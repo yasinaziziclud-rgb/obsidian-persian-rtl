@@ -1,0 +1,9 @@
+{
+  "id": "persian-rtl",
+  "name": "Persian RTL",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "راست‌چین هوشمند متن فارسی در ویرایشگر و حالت خواندن",
+  "author": "Persian RTL",
+  "isDesktopOnly": false
+}

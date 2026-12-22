@@ -1,0 +1,26 @@
+.cm-line[dir="rtl"], .markdown-rendered [dir="rtl"] { direction: rtl; text-align: right; }
+.cm-line[dir="ltr"], .markdown-rendered [dir="ltr"] { direction: ltr; text-align: left; }
+
+.markdown-rendered pre, .markdown-rendered code, .cm-line.HyperMD-codeblock {
+  direction: ltr; text-align: left; unicode-bidi: isolate;
+}
+
+.markdown-rendered blockquote[dir="rtl"] {
+  border-left: none;
+  border-right: var(--blockquote-border-thickness) solid var(--blockquote-border-color);
+  padding-left: 0;
+  padding-right: var(--size-4-6);
+}
+.markdown-rendered ul[dir="rtl"], .markdown-rendered ol[dir="rtl"] { padding-right: 2em; padding-left: 0; }
+
+/* عنوان‌ها، فهرست فایل‌ها و خانه‌های جدول */
+.inline-title, .view-header-title, .nav-file-title-content, .nav-folder-title-content,
+.workspace-tab-header-inner-title, .cm-table-widget .table-cell-wrapper {
+  unicode-bidi: plaintext; text-align: start;
+}
+
+body.persian-rtl-font .markdown-rendered,
+body.persian-rtl-font .cm-content,
+body.persian-rtl-font .inline-title { font-family: var(--persian-rtl-font), var(--font-text); }
+body.persian-rtl-font .markdown-rendered code, body.persian-rtl-font .markdown-rendered pre,
+body.persian-rtl-font .HyperMD-codeblock { font-family: var(--font-monospace); }
