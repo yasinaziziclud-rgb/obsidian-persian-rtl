@@ -1,9 +1,8 @@
 {
   "id": "persian-rtl",
   "name": "Persian RTL",
-  "version": "1.0.0",
-  "minAppVersion": "1.4.0",
-  "description": "راست‌چین هوشمند متن فارسی در ویرایشگر و حالت خواندن",
+"version": "1.0.1",
+"description": "Smart right-to-left support for Persian text in the editor and reading view.",
   "author": "Persian RTL",
   "isDesktopOnly": false
 }
